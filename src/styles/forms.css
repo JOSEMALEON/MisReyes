@@ -1,0 +1,162 @@
+/* ════════════════════════════════════════════════════════════════════════════
+   SUGERENCIAS · formulario
+   ════════════════════════════════════════════════════════════════════════════ */
+
+.suggestions__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: start;
+}
+
+.suggestions__intro {
+  display: grid;
+  gap: var(--space-4);
+  position: sticky;
+  top: calc(var(--header-h) + 2rem);
+}
+
+.privacy-note {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  max-width: 46ch;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px dashed rgba(196, 210, 255, 0.16);
+  font-size: var(--step--1);
+  color: var(--text-muted);
+}
+
+.privacy-note svg {
+  flex: none;
+  margin-top: 0.15rem;
+  color: var(--gold-300);
+}
+
+@media (max-width: 860px) {
+  .suggestions__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .suggestions__intro {
+    position: static;
+  }
+}
+
+.suggestion-form {
+  display: grid;
+  gap: var(--space-5);
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.field label {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--text-strong);
+}
+
+.field label span {
+  color: var(--gold-300);
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--glass-border);
+  background: rgba(4, 7, 19, 0.5);
+  color: var(--text-strong);
+  font-size: 1rem; /* ≥16px evita el zoom automático en iOS */
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field textarea {
+  min-height: 9rem;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--glass-border-strong);
+  box-shadow: 0 0 0 4px rgba(233, 196, 124, 0.12);
+}
+
+.field.has-error input,
+.field.has-error textarea {
+  border-color: rgba(255, 138, 138, 0.6);
+}
+
+.field__foot {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.field__error {
+  font-size: 0.84rem;
+  color: var(--danger);
+}
+
+.field__count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.suggestion-form__submit {
+  justify-self: start;
+  min-width: 13rem;
+}
+
+@media (max-width: 480px) {
+  .suggestion-form__submit {
+    justify-self: stretch;
+  }
+}
+
+.form-feedback-region:empty {
+  display: none;
+}
+
+.form-feedback {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+}
+
+.form-feedback svg {
+  flex: none;
+  margin-top: 0.15rem;
+}
+
+.form-feedback--success {
+  color: var(--emerald-200);
+  background: rgba(52, 211, 153, 0.1);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+}
+
+.form-feedback--error {
+  color: #ffd1d1;
+  background: var(--danger-bg);
+  border: 1px solid rgba(255, 138, 138, 0.35);
+}
