@@ -50,7 +50,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 3,
   },
   {
     id: 'portamazos',
