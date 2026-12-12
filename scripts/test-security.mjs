@@ -50,7 +50,12 @@ async function current() {
 const all = await api('gift_status?select=gift_id,quantity,purchased')
 check('Lectura pública de estados', all.status === 200 && all.body.length >= 13, all)
 const units = Array.isArray(all.body) ? all.body.reduce((s, r) => s + r.quantity, 0) : 0
-check(`13 regalos y 14 unidades registradas (hay ${all.body.length} y ${units})`, all.body.length === 13 && units === 14)
+const { GIFTS } = await import('../src/data/gifts.js')
+const expectedUnits = GIFTS.reduce((s, g) => s + g.quantity, 0)
+check(
+  `${GIFTS.length} regalos y ${expectedUnits} unidades registradas (hay ${all.body.length} y ${units})`,
+  all.body.length === GIFTS.length && units === expectedUnits,
+)
 
 const events = await api('gift_events?select=*')
 check('El historial NO es legible por visitantes', events.status !== 200 || (Array.isArray(events.body) && events.body.length === 0), events)

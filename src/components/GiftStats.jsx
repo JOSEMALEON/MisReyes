@@ -37,7 +37,7 @@ export default function GiftStats({ stats, loading }) {
               compradas
             </span>
             <span className="stats__units-note">
-              {stats.totalGifts} regalos · {stats.totalUnits} unidades (los bastones son 2)
+              {stats.totalGifts} regalos · {stats.totalUnits} unidades (algunos regalos admiten varias)
             </span>
           </p>
         </div>

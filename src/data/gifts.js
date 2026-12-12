@@ -57,7 +57,8 @@ export const GIFTS = [
   {
     id: 'portamazos',
     name: 'Portamazos',
-    description: 'Gamegenic Double Deck Holder 200+ XL en negro: caja para guardar dos mazos de cartas.',
+    description:
+      'Gamegenic Double Deck Holder 200+ XL en negro: caja para guardar dos mazos de cartas. Me valen hasta 3: se pueden regalar por separado.',
     brand: 'Gamegenic',
     category: 'accesorios',
     store: 'Amazon',
@@ -66,7 +67,7 @@ export const GIFTS = [
     image: 'images/portamazos.webp',
     url: 'https://amzn.eu/d/0e80cXYq',
     alternatives: [],
-    quantity: 1,
+    quantity: 3,
     size: null,
     priority: 3,
   },
