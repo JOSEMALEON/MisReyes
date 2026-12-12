@@ -21,14 +21,17 @@ function GiftImage({ gift }) {
     )
   }
   return (
-    <img
-      src={publicAsset(gift.image)}
-      alt={`Fotografía de ${gift.name}`}
-      width="800"
-      height="600"
-      loading="lazy"
-      decoding="async"
-    />
+    <>
+      <img
+        src={publicAsset(gift.image)}
+        alt={gift.imageNote ? `${gift.imageNote}: producto similar a ${gift.name}` : `Fotografía de ${gift.name}`}
+        width="800"
+        height="600"
+        loading="lazy"
+        decoding="async"
+      />
+      {gift.imageNote && <span className="gift-card__image-note">{gift.imageNote}</span>}
+    </>
   )
 }
 

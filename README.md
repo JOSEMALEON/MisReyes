@@ -270,6 +270,7 @@ Guarda, comprueba con `npm run dev` y [publica](#publicar-cambios).
 1. Guarda la imagen en `public/images/`, preferiblemente en **WebP, 800×600 px (4:3)** y menos de 100 KB. Puedes convertirla en <https://squoosh.app>.
 2. En el regalo: `image: 'images/nombre-de-la-foto.webp'`.
 3. Usa solo fotos oficiales del producto, para uso personal y no comercial, y conserva el enlace a la tienda.
+4. Si no consigues la foto exacta, puedes usar una foto libre de un producto parecido (por ejemplo, de Pexels o Unsplash) y añadir `imageNote: 'Imagen orientativa'`. Se mostrará un aviso sobre la imagen. Así está configurado el abrigo, porque Zara bloquea el acceso a sus fotos.
 
 ### Añadir un regalo
 

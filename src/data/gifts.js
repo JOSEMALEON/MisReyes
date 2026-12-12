@@ -20,6 +20,8 @@
  *   price        Precio orientativo en euros (número) o null → «Consultar precio».
  *   priceCheckedAt  Fecha (AAAA-MM-DD) en que se comprobó el precio.
  *   image        Ruta dentro de /public (p. ej. 'images/foto.webp') o null.
+ *   imageNote    (opcional) Aviso sobre la foto, p. ej. 'Imagen orientativa'
+ *                cuando no es la foto exacta del producto.
  *   url          Enlace al producto (si no tiene alternativas).
  *   alternatives Lista de opciones equivalentes; comprar UNA cubre el regalo.
  *                Cada opción: { id, label, url, price, image, store }.
@@ -125,7 +127,10 @@ export const GIFTS = [
     store: 'Zara',
     price: null,
     priceCheckedAt: null,
-    image: null,
+    // Zara no permite obtener su foto: usamos una imagen libre (Pexels) de un
+    // abrigo parecido y lo indicamos con `imageNote`.
+    image: 'images/abrigo-lana-espiga-orientativa.webp',
+    imageNote: 'Imagen orientativa',
     url: 'https://www.zara.com/es/es/abrigo-cruzado-100-lana--espiga-p06441666.html?v1=577859120',
     alternatives: [],
     quantity: 1,

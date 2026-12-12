@@ -317,6 +317,24 @@
   color: var(--text-muted);
 }
 
+/* Aviso sobre fotos que no son la del producto exacto */
+.gift-card__image-note {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: rgba(6, 10, 24, 0.78);
+  border: 1px solid rgba(196, 210, 255, 0.2);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
 .gift-card__badges {
   position: absolute;
   inset: 0.75rem 0.75rem auto;
