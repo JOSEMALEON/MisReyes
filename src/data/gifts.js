@@ -50,7 +50,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: 3,
+    priority: 1,
   },
   {
     id: 'portamazos',
@@ -66,7 +66,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 3,
   },
   {
     id: 'mochila-forclaz-mt900',
@@ -82,7 +82,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 2,
   },
   {
     id: 'tarp-solognac',
@@ -98,7 +98,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 2,
   },
   {
     id: 'bastones-mt500',
@@ -114,7 +114,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 2,
     size: null,
-    priority: null,
+    priority: 2,
   },
   {
     id: 'abrigo-lana-espiga',
@@ -131,7 +131,7 @@ export const GIFTS = [
     quantity: 1,
     size: null,
     sizeRequired: true,
-    priority: null,
+    priority: 3,
   },
   {
     id: 'nike-air-force-1',
@@ -165,7 +165,7 @@ export const GIFTS = [
     quantity: 1,
     size: null,
     sizeRequired: true,
-    priority: null,
+    priority: 3,
   },
   {
     id: 'cuchillo-supervivencia',
@@ -181,7 +181,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 1,
   },
   {
     id: 'new-balance-740',
@@ -198,7 +198,7 @@ export const GIFTS = [
     quantity: 1,
     size: null,
     sizeRequired: true,
-    priority: null,
+    priority: 1,
   },
   {
     id: 'manta-confort',
@@ -214,7 +214,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 1,
   },
   {
     id: 'esterilla-forclaz-mt500',
@@ -230,7 +230,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 3,
   },
   {
     id: 'aislante-hinchable-mt500',
@@ -246,7 +246,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 2,
   },
   {
     id: 'sierra-nordic-pocket-saw',
@@ -262,6 +262,6 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 2,
   },
 ]
