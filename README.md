@@ -193,8 +193,9 @@ gh variable set VITE_FORMSPREE_FORM_ID --body "xxxxxxxx"
 2. **New project** → nombre `mis-reyes`, región **West EU (Ireland)** o la más cercana, contraseña de base de datos fuerte (guárdala en tu gestor de contraseñas, no en el proyecto).
 3. Abre **SQL Editor** → *New query*, pega el contenido de `supabase/migrations/20261212000000_gift_status.sql` y pulsa **Run**.
 4. Repite con `supabase/migrations/20261212000100_seed_gifts.sql`.
-5. En **Table Editor** deberías ver `gift_status` con 13 filas.
-6. Copia la URL y la *publishable key* en `.env.local` y en las variables de GitHub.
+5. Ejecuta también, en orden, el resto de archivos de `supabase/migrations/` (añaden o ajustan regalos).
+6. En **Table Editor** deberías ver `gift_status` con una fila por regalo (14 a día de hoy).
+7. Copia la URL y la *publishable key* en `.env.local` y en las variables de GitHub.
 
 ### Qué hace cada tabla
 

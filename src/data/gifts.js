@@ -90,7 +90,7 @@ export const GIFTS = [
     alternatives: [],
     quantity: 1,
     size: null,
-    priority: null,
+    priority: 1,
   },
   {
     id: 'mochila-forclaz-mt900',

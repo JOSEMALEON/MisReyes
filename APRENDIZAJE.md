@@ -226,7 +226,7 @@ const visibleGifts = useMemo(
 )
 ```
 
-**¿Es necesario?** Con 13 regalos el cálculo es instantáneo. Lo usamos porque la cuenta atrás no provoca nuevos pintados de esta sección, y como ejemplo didáctico. Regla práctica: **no lo uses por defecto**, solo cuando un cálculo sea costoso o necesites que un objeto conserve su identidad.
+**¿Es necesario?** Con una lista de unos 15 regalos el cálculo es instantáneo. Lo usamos porque la cuenta atrás no provoca nuevos pintados de esta sección, y como ejemplo didáctico. Regla práctica: **no lo uses por defecto**, solo cuando un cálculo sea costoso o necesites que un objeto conserve su identidad.
 
 ### `useRef`
 

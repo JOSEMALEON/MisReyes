@@ -34,6 +34,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
+  min-height: 44px; /* tamaño táctil mínimo recomendado */
   text-decoration: none;
   color: var(--text-strong);
   font-family: var(--font-display);
@@ -130,8 +131,15 @@
 }
 
 @media (max-width: 860px) {
+  /* Ocultamos el texto solo visualmente: los lectores de pantalla lo siguen
+     leyendo, así los iconos conservan su nombre accesible. */
   .site-nav span {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
   }
 
   .site-nav a {
