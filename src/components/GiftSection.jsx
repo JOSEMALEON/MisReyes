@@ -4,6 +4,7 @@ import { filterGifts, sortGifts, STATUS } from '../utils/giftLogic.js'
 import GiftFilters from './GiftFilters.jsx'
 import GiftList from './GiftList.jsx'
 import GiftSearch from './GiftSearch.jsx'
+import MySizes from './MySizes.jsx'
 
 const INITIAL_FILTERS = { query: '', status: 'all', category: 'all', priority: 'all', sortBy: 'original' }
 
@@ -48,6 +49,8 @@ export default function GiftSection({ gifts, loadState, pendingIds, onRequestCha
             lo verán al instante todas las personas que visiten la lista.
           </p>
         </div>
+
+        <MySizes />
 
         {loadState === 'error' && (
           <div className="banner banner--error glass" role="alert">
