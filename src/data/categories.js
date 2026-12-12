@@ -10,6 +10,7 @@ export const CATEGORIES = [
   { id: 'senderismo', label: 'Senderismo', icon: 'mountain' },
   { id: 'ropa', label: 'Ropa y calzado', icon: 'shirt' },
   { id: 'accesorios', label: 'Accesorios', icon: 'package' },
+  { id: 'juegos', label: 'Juegos y cartas', icon: 'dices' },
 ]
 
 /** Acceso rápido por id: CATEGORY_BY_ID.camping.label */

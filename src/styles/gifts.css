@@ -511,6 +511,25 @@
   color: var(--text-muted);
 }
 
+/* Aviso destacado (condiciones o exclusiones del regalo) */
+.gift-card__alert {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-sm);
+  background: rgba(246, 178, 74, 0.08);
+  border: 1px solid rgba(246, 178, 74, 0.32);
+  color: var(--amber-300);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.gift-card__alert svg {
+  flex: none;
+  margin-top: 0.1rem;
+}
+
 .gift-card__note {
   margin-top: -0.4rem;
   font-size: 0.78rem;

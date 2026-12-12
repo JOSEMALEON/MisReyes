@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Check, ExternalLink, Minus, Plus, RotateCcw, Ruler, Star } from 'lucide-react'
+import { Check, CircleAlert, ExternalLink, Minus, Plus, RotateCcw, Ruler, Star } from 'lucide-react'
 import { CATEGORY_BY_ID, PRIORITY_BY_VALUE } from '../data/categories.js'
 import { formatPrice, formatShortDate, publicAsset } from '../utils/format.js'
 import { STATUS, STATUS_LABEL } from '../utils/giftLogic.js'
@@ -150,6 +150,12 @@ export default function GiftCard({ gift, loading, disabled, pending, onRequestCh
         </h3>
         {gift.brand && <p className="gift-card__brand">{gift.brand}</p>}
         {gift.description && <p className="gift-card__desc">{gift.description}</p>}
+        {gift.note && (
+          <p className="gift-card__alert">
+            <CircleAlert size={16} aria-hidden="true" />
+            <span>{gift.note}</span>
+          </p>
+        )}
 
         {/* Alternativas: varias tiendas/modelos para UN mismo regalo */}
         {gift.alternatives.length > 0 && (

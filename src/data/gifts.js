@@ -20,6 +20,7 @@
  *   price        Precio orientativo en euros (número) o null → «Consultar precio».
  *   priceCheckedAt  Fecha (AAAA-MM-DD) en que se comprobó el precio.
  *   image        Ruta dentro de /public (p. ej. 'images/foto.webp') o null.
+ *   note         (opcional) Aviso destacado en la tarjeta (condiciones, exclusiones…).
  *   imageNote    (opcional) Aviso sobre la foto, p. ej. 'Imagen orientativa'
  *                cuando no es la foto exacta del producto.
  *   url          Enlace al producto (si no tiene alternativas).
@@ -70,6 +71,26 @@ export const GIFTS = [
     quantity: 3,
     size: null,
     priority: 3,
+  },
+  {
+    id: 'mazos-commander-mtg',
+    name: 'Mazos Commander MTG',
+    description:
+      'Cualquier mazo preconstruido de Commander de Magic: The Gathering, de cualquier colección propia de Magic.',
+    // Aviso destacado en la tarjeta
+    note: 'No valen los mazos de colecciones con licencias externas: Tortugas Ninja, Star Trek, Marvel, Avatar ni ninguna otra IP que no sea de Magic.',
+    brand: 'Magic: The Gathering',
+    category: 'juegos',
+    store: 'Cualquier tienda',
+    price: null,
+    priceCheckedAt: null,
+    image: 'images/mazos-commander-mtg-orientativa.webp',
+    imageNote: 'Imagen orientativa',
+    url: 'https://www.amazon.es/s?k=mazo+commander+magic+the+gathering',
+    alternatives: [],
+    quantity: 1,
+    size: null,
+    priority: null,
   },
   {
     id: 'mochila-forclaz-mt900',
